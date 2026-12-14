@@ -5,12 +5,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="css/styles.css">
+  <style>
+    header { position: relative; }
+    .header-photo { position: absolute; left: 4%; top: 50%; transform: translateY(-50%);
+      width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+    footer a { color: #fff; }
+    @media screen and (max-width: 619px) { .header-photo { display: none; } }
+  </style>
   <title>Santana Machado: Contact</title>
 </head>
 <body>
   <div id="wrapper">
     <!-- Header -->
     <header>
+      <img class="header-photo" src="ME.jpg" alt="Santana Machado">
       <h1>Santana Machado</h1>
       <p class="tagline">Welcome to my personal website</p>
     </header>
@@ -36,6 +44,7 @@
     <!-- Footer -->
     <footer>
       <p>&copy; Copyright 2026 Santana Machado. All Rights Reserved.</p>
+      <p><a href="mailto:Santana.machado10@gmail.com">Santana.machado10@gmail.com</a></p>
     </footer>
   </div>
 </body>

@@ -5,12 +5,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="css/styles.css">
+  <style>
+    header { position: relative; }
+    .header-photo { position: absolute; left: 4%; top: 50%; transform: translateY(-50%);
+      width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+    footer a { color: #fff; }
+    @media screen and (max-width: 619px) { .header-photo { display: none; } }
+    .main-image { width: 100%; height: 260px; object-fit: cover; border-radius: 8px; margin-bottom: 1em; }
+    .cards { display: flex; flex-wrap: wrap; gap: 20px; margin-top: 1.5em; }
+    .card { flex: 1; min-width: 200px; border: 1px solid #ddd; border-radius: 8px; padding: 12px;
+      text-align: center; text-decoration: none; color: #222; }
+    .card:hover { border-color: #2c3e50; }
+    .card img { width: 100%; height: 150px; object-fit: cover; border-radius: 6px; }
+    .card h3 { color: #2c3e50; margin: 0.5em 0 0.3em; }
+    .card p { margin: 0; font-size: 0.9em; }
+  </style>
   <title>Santana Machado: Home</title>
 </head>
 <body>
   <div id="wrapper">
     <!-- Header -->
     <header>
+      <img class="header-photo" src="ME.jpg" alt="Santana Machado">
       <h1>Santana Machado</h1>
       <p class="tagline">Welcome to my personal website</p>
     </header>
@@ -27,17 +43,34 @@
 
     <!-- Content area -->
     <main>
+      <img class="main-image" src="hiking3.jpg" alt="Mountain view with fall colors">
       <h2>Hi, I'm Santana!</h2>
-      <img src="ME.jpg" alt="Photo of Santana Machado" width="250">
       <p>Welcome to my website! I'm a student at Wor-Wic Community College studying Full Stack Web Development.
          This site is all about me: who I am, what I love to do, and how to reach me.</p>
-      <p>Use the links above to learn more about me, check out my hobbies,
-         or get in touch.</p>
+
+      <div class="cards">
+        <a class="card" href="about.html">
+          <img src="salisbury.jpg" alt="Sunset over a farm field">
+          <h3>About Me</h3>
+          <p>Where I'm from, school and my goals.</p>
+        </a>
+        <a class="card" href="hobbies.html">
+          <img src="baking1.jpg" alt="Birthday cake decorated with little cats">
+          <h3>Hobbies</h3>
+          <p>Baking, hiking and family time.</p>
+        </a>
+        <a class="card" href="contact.html">
+          <img src="hiking1.jpg" alt="Me smiling at a cliff overlook">
+          <h3>Contact</h3>
+          <p>The best way to reach me.</p>
+        </a>
+      </div>
     </main>
 
     <!-- Footer -->
     <footer>
       <p>&copy; Copyright 2026 Santana Machado. All Rights Reserved.</p>
+      <p><a href="mailto:Santana.machado10@gmail.com">Santana.machado10@gmail.com</a></p>
     </footer>
   </div>
 </body>

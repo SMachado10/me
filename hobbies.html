@@ -9,6 +9,11 @@
     .gallery { display: flex; flex-wrap: wrap; gap: 12px; margin: 10px 0 25px; }
     .gallery img { width: 200px; height: 240px; object-fit: cover; border-radius: 8px; }
     .wide-photo { width: 100%; max-width: 500px; border-radius: 8px; }
+    header { position: relative; }
+    .header-photo { position: absolute; left: 4%; top: 50%; transform: translateY(-50%);
+      width: 75px; height: 75px; border-radius: 50%; object-fit: cover; border: 2px solid #fff; }
+    footer a { color: #fff; }
+    @media screen and (max-width: 619px) { .header-photo { display: none; } }
   </style>
   <title>Santana Machado: Hobbies</title>
 </head>
@@ -16,6 +21,7 @@
   <div id="wrapper">
     <!-- Header -->
     <header>
+      <img class="header-photo" src="ME.jpg" alt="Santana Machado">
       <h1>Santana Machado</h1>
       <p class="tagline">Welcome to my personal website</p>
     </header>
@@ -62,6 +68,7 @@
     <!-- Footer -->
     <footer>
       <p>&copy; Copyright 2026 Santana Machado. All Rights Reserved.</p>
+      <p><a href="mailto:Santana.machado10@gmail.com">Santana.machado10@gmail.com</a></p>
     </footer>
   </div>
 </body>
